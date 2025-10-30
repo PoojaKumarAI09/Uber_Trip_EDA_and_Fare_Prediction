@@ -1,0 +1,2 @@
+LinearRegression: RMSE=7.40, R²=0.999
+DecisionTreeRegressor: RMSE=34.87, R²=0.973
